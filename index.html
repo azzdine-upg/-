@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>عيد ميلاد سعيد رفيف 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Amiri', serif;
+      background: linear-gradient(135deg, #ffb6c1, #ffc0cb, #ffe4e1);
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 60px;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+      font-family: "Cairo", cursive;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff, 0 0 20px #ff69b4, 0 0 30px #ff69b4; }
+      to   { text-shadow: 0 0 20px #fff, 0 0 30px #ff1493, 0 0 40px #ff1493; }
+    }
+    .message {
+      max-width: 800px;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(8px);
+      font-size: 22px;
+      line-height: 1.8;
+      color: #fff;
+      box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 2.5s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 18px;
+      color: #fff;
+      opacity: 0.9;
+    }
+    /* قلوب متحركة */
+    .hearts {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: -1;
+    }
+    .hearts span {
+      position: absolute;
+      display: block;
+      color: rgba(255,255,255,0.8);
+      font-size: 30px;
+      animation: move 8s linear infinite;
+    }
+    @keyframes move {
+      0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎀 رفيف 🎀</h1>
+  <div class="message">
+    <p>
+      رفيف الغالية، في يوم ميلادك أحب أشكرك من كل قلبي 🌹.  
+      شكرًا على وجودك الجميل، وعلى كل مرة كنتِ بجانبي لما كنت أحتاج شخص يسمعني ويفهمني.  
+      شكرًا على رسائلك اللي كانت تدخل البهجة لقلبي، وعلى مبادرتك دائمًا إنك تخليني أبتسم.  
+      شكرًا على الصور الحلوة اللي شاركتيها معي، وعلى كل تفاصيلك الصغيرة اللي فرّحتني.  
+      يمكن ما مضى وقت طويل من معرفتنا، بس بصدق كأنك صرتِ أقرب إنسانة لقلبي.  
+      أنتِ روح لطيفة مليانة حب واهتمام، ووجودك لحاله كافي يخلي الدنيا أحلى.  
+      أتمنى لك عيد ميلاد مليء بالفرح، وبداية سنة جديدة كلها نجاح، صحة، وسعادة.  
+      كل عام وأنتِ أجمل رفيف في الدنيا 🎉💖.  
+    </p>
+  </div>
+
+  <footer>
+    ـــ من عزالدين 💌
+  </footer>
+
+  <!-- قلوب متحركة -->
+  <div class="hearts">
+    <span style="left:10%; animation-delay:0s;">❤</span>
+    <span style="left:30%; animation-delay:2s;">💖</span>
+    <span style="left:50%; animation-delay:4s;">💕</span>
+    <span style="left:70%; animation-delay:1s;">💞</span>
+    <span style="left:90%; animation-delay:3s;">💓</span>
+  </div>
+</body>
+</html>
